@@ -6,18 +6,26 @@
   },
   "articles": [
     {
-      "id": "welcome-to-the-brief",
-      "category": "ABOUT",
-      "title": "Welcome to The Brief Australia",
-      "excerpt": "Your independent home for Australian news, politics, world affairs and sport.",
-      "date": "2026-12-17T08:00:00+08:00",
-      "author": "The Brief Australia",
-      "image": "",
-      "featured": true,
-      "body": [
-        "Welcome to The Brief Australia — an independent digital news project covering the stories shaping Australia and the world.",
-        "This is a starter article. Replace it with your own reporting, explainers and analysis when you publish your website.",
-        "When reporting, link to original documents and reliable sources, distinguish confirmed facts from developing information, and correct errors transparently."
+   
+{
+  "id": "breaking-news-example",
+  "category": "POLITICS",
+  "title": "Major political announcement made",
+  "excerpt": "A short introduction explaining the latest development.",
+  "date": "2026-12-17T17:00:00+08:00",
+  "author": "The Brief Australia",
+  "image": "",
+  "featured": true,
+  "body": [
+    "Write your opening paragraph here. Explain the main development.",
+    "Add another paragraph with further details and context.",
+    "Include relevant quotes, background and source attribution."
+  ]
+}
+
+  ]
+}
+
       ]
     }
   ],
