@@ -1,3 +1,4 @@
+
 {
   "site": {
     "name": "THE BRIEF AUSTRALIA",
@@ -6,26 +7,18 @@
   },
   "articles": [
     {
-   
-{
-  "id": "breaking-news-example",
-  "category": "POLITICS",
-  "title": "Major political announcement made",
-  "excerpt": "A short introduction explaining the latest development.",
-  "date": "2026-12-17T17:00:00+08:00",
-  "author": "The Brief Australia",
-  "image": "",
-  "featured": true,
-  "body": [
-    "Write your opening paragraph here. Explain the main development.",
-    "Add another paragraph with further details and context.",
-    "Include relevant quotes, background and source attribution."
-  ]
-}
-
-  ]
-}
-
+      "id": "breaking-news-example",
+      "category": "POLITICS",
+      "title": "Major political announcement made",
+      "excerpt": "A short introduction explaining the latest development.",
+      "date": "2026-12-17T17:00:00+08:00",
+      "author": "The Brief Australia",
+      "image": "",
+      "featured": true,
+      "body": [
+        "Write your opening paragraph here. Explain the main development.",
+        "Add another paragraph with further details and context.",
+        "Include relevant quotes, background and source attribution."
       ]
     }
   ],
