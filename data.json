@@ -1,4 +1,3 @@
-
 {
   "site": {
     "name": "THE BRIEF AUSTRALIA",
@@ -11,7 +10,7 @@
       "category": "POLITICS",
       "title": "Major political announcement made",
       "excerpt": "A short introduction explaining the latest development.",
-      "date": "2026-12-17T17:00:00+08:00",
+      "date": "2026-12-17",
       "author": "The Brief Australia",
       "image": "",
       "featured": true,
@@ -24,26 +23,18 @@
   ],
   "liveBlogs": [
     {
-      "id": "sample-live-blog",
-      "title": "Live coverage: your next developing story",
-      "summary": "A demonstration live blog. Replace this with the event or developing story you are covering.",
+      "id": "cyber-attacks-live",
+      "title": "Australia under attack: Cyber attacks cause havoc nationwide",
+      "summary": "Cyberattacks continue to effect supply chains in Woolworths with many Australian companies under threat from hackers.",
       "category": "AUSTRALIA",
-      "status": "DEMO",
-      "updated": "2026-12-17T16:00:00+08:00",
+      "status": "LIVE",
+      "updated": "2026-12-17",
       "updates": [
         {
-          "time": "2026-12-17T16:00:00+08:00",
-          "label": "LATEST",
-          "title": "Your latest update goes here",
-          "text": "Add the newest confirmed development here. Include clear attribution and a link to the original source where possible.",
-          "source": "",
-          "sourceName": ""
-        },
-        {
-          "time": "2026-12-17T15:30:00+08:00",
-          "label": "BACKGROUND",
-          "title": "Earlier context",
-          "text": "Use older entries to keep a chronological record of how the story developed.",
+          "time": "2026-12-17",
+          "label": "BREAKING",
+          "title": "Woolworths services to remain offline until the new year",
+          "text": "Woolworths have confirmed that their online services will not resume until 2027.",
           "source": "",
           "sourceName": ""
         }
