@@ -1,0 +1,52 @@
+{
+  "site": {
+    "name": "THE BRIEF AUSTRALIA",
+    "tagline": "Independent news. Clearly told.",
+    "description": "Australian news, politics, world affairs and sport."
+  },
+  "articles": [
+    {
+      "id": "welcome-to-the-brief",
+      "category": "ABOUT",
+      "title": "Welcome to The Brief Australia",
+      "excerpt": "Your independent home for Australian news, politics, world affairs and sport.",
+      "date": "2026-12-17T08:00:00+08:00",
+      "author": "The Brief Australia",
+      "image": "",
+      "featured": true,
+      "body": [
+        "Welcome to The Brief Australia — an independent digital news project covering the stories shaping Australia and the world.",
+        "This is a starter article. Replace it with your own reporting, explainers and analysis when you publish your website.",
+        "When reporting, link to original documents and reliable sources, distinguish confirmed facts from developing information, and correct errors transparently."
+      ]
+    }
+  ],
+  "liveBlogs": [
+    {
+      "id": "sample-live-blog",
+      "title": "Live coverage: your next developing story",
+      "summary": "A demonstration live blog. Replace this with the event or developing story you are covering.",
+      "category": "AUSTRALIA",
+      "status": "DEMO",
+      "updated": "2026-12-17T16:00:00+08:00",
+      "updates": [
+        {
+          "time": "2026-12-17T16:00:00+08:00",
+          "label": "LATEST",
+          "title": "Your latest update goes here",
+          "text": "Add the newest confirmed development here. Include clear attribution and a link to the original source where possible.",
+          "source": "",
+          "sourceName": ""
+        },
+        {
+          "time": "2026-12-17T15:30:00+08:00",
+          "label": "BACKGROUND",
+          "title": "Earlier context",
+          "text": "Use older entries to keep a chronological record of how the story developed.",
+          "source": "",
+          "sourceName": ""
+        }
+      ]
+    }
+  ]
+}

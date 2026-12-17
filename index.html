@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The Brief Australia — independent news, clearly told.">
+  <meta name="theme-color" content="#101010">
+  <title>The Brief Australia</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topline"><div class="wrap topline-inner"><span>INDEPENDENT DIGITAL NEWS</span><span id="today"></span></div></div>
+  <header class="masthead wrap">
+    <a class="brand" href="#" aria-label="The Brief Australia home">
+      <span class="brand-kicker">THE</span><span class="brand-main">BRIEF</span><span class="brand-country">AUSTRALIA</span>
+    </a>
+    <p class="tagline">Independent news.<br>Clearly told.</p>
+  </header>
+  <nav class="nav">
+    <div class="wrap nav-inner">
+      <a class="nav-link active" href="#home" data-view="home">HOME</a>
+      <a class="nav-link" href="#news" data-view="news">LATEST NEWS</a>
+      <a class="nav-link" href="#live" data-view="live">LIVE BLOGS <span class="live-dot"></span></a>
+      <a class="nav-link" href="#politics" data-category="POLITICS">POLITICS</a>
+      <a class="nav-link" href="#australia" data-category="AUSTRALIA">AUSTRALIA</a>
+      <a class="nav-link" href="#world" data-category="WORLD">WORLD</a>
+      <a class="nav-link" href="#sport" data-category="SPORT">SPORT</a>
+    </div>
+  </nav>
+  <main class="wrap">
+    <div class="ticker"><span class="ticker-label">THE BRIEF</span><span id="ticker-text">Independent news. Clearly told.</span></div>
+    <section id="home-view">
+      <div class="section-heading"><div><span class="eyebrow">THE LATEST</span><h1>Top stories</h1></div><a href="#news" class="text-link">ALL NEWS ↗</a></div>
+      <div id="featured" class="featured-grid"></div>
+      <div class="columns">
+        <section class="main-column">
+          <div class="section-heading compact"><div><span class="eyebrow">STAY INFORMED</span><h2>Latest news</h2></div><a href="#news" class="text-link">VIEW ALL ↗</a></div>
+          <div id="latest-list" class="story-list"></div>
+        </section>
+        <aside class="side-column">
+          <div class="side-heading"><span class="live-dot"></span><h2>Live coverage</h2></div>
+          <div id="home-live" class="live-list"></div>
+          <div class="about-card"><span class="eyebrow">ABOUT US</span><h3>News that gets to the point.</h3><p>The Brief Australia covers the stories that matter, with clear updates and context.</p></div>
+        </aside>
+      </div>
+    </section>
+    <section id="listing-view" class="hidden">
+      <div class="section-heading"><div><span class="eyebrow" id="listing-eyebrow">THE LATEST</span><h1 id="listing-title">Latest news</h1></div></div>
+      <div id="listing-content" class="listing-grid"></div>
+    </section>
+    <section id="article-view" class="hidden article-page">
+      <a href="#news" class="back-link">← BACK TO NEWS</a>
+      <div id="article-content"></div>
+    </section>
+    <section id="blog-view" class="hidden blog-page">
+      <a href="#live" class="back-link">← ALL LIVE BLOGS</a>
+      <div id="blog-content"></div>
+    </section>
+    <footer class="footer">
+      <div class="footer-brand">THE BRIEF <span>AUSTRALIA</span></div>
+      <p>Independent news. Clearly told.</p>
+      <div class="footer-bottom"><span>© <span id="year"></span> The Brief Australia</span><span>News · Politics · Australia · World · Sport</span></div>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
