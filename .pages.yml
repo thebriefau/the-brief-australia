@@ -1,3 +1,8 @@
+
+media:
+  input: images
+  output: /images
+
 content:
   - name: data
     label: Site data
@@ -12,8 +17,10 @@ content:
           - name: tagline
             type: string
           - name: description
-            type: string
+            type: text
+
       - name: articles
+        label: Articles
         type: object
         list: true
         fields:
@@ -24,19 +31,21 @@ content:
           - name: title
             type: string
           - name: excerpt
-            type: string
+            type: text
           - name: date
             type: date
           - name: author
             type: string
           - name: image
-            type: string
+            type: image
           - name: featured
             type: boolean
           - name: body
             type: text
             list: true
+
       - name: liveBlogs
+        label: Live blogs
         type: object
         list: true
         fields:
@@ -45,7 +54,7 @@ content:
           - name: title
             type: string
           - name: summary
-            type: string
+            type: text
           - name: category
             type: string
           - name: status
@@ -68,3 +77,9 @@ content:
                 type: string
               - name: sourceName
                 type: string
+              - name: image
+                type: image
+
+settings:
+  content:
+    merge: true
